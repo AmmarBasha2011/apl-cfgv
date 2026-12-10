@@ -1,0 +1,20 @@
+{
+  "name": "cfgv",
+  "package": "cfgv",
+  "version": "1.0.0",
+  "title": "مكتبة cfgv للغة APL",
+  "description": "مكتبة cfgv للغة APL. كلمات عربية للغة APL تلف حزمة cfgv.",
+  "entry": "cfgv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cfgv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cfgv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cfgv"
+}
